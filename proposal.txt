@@ -1,0 +1,87 @@
+Hola,
+
+Leí tu publicación con mucha atención y entiendo perfectamente lo que necesitás — una plataforma PropTech completa donde familias, constructoras y un administrador interactúan con portales personalizados, con control de fideicomisos, trazabilidad de obra y reportes financieros.
+
+Antes de escribir esta propuesta, construí una demo funcional de Certia para que veas cómo pienso, no solo lo que digo:
+
+https://github.com/nightfairy5831/certia
+
+Lo que la demo ya incluye:
+
+Web Pública de Marketing:
+- Landing page profesional con hero, sección "Cómo Funciona" en 4 pasos, funcionalidades por tipo de usuario, planes de precios y formulario de contacto
+- Diseño responsive, moderno y optimizado para conversión
+
+Portal de Familias:
+- Dashboard con saldo de fideicomiso en tiempo real, avance general de obra y KPIs
+- Línea de tiempo visual de las 7 etapas del proyecto con estado y progreso
+- Galería de fotos de inspección con geolocalización (lat/lng visible)
+- Detalle financiero completo: presupuesto total vs ejecutado vs saldo disponible
+- Sección de informes descargables (estado de obra, certificados, cronograma)
+
+Portal de Constructoras:
+- Dashboard con obras activas, etapas aprobadas, pagos recibidos y score
+- Vista detallada de cada obra con avance, etapa actual y montos
+- Tabla de historial de etapas aprobadas por proyecto
+- Registro completo de pagos con estados (pagado, aprobado, pendiente)
+- Sistema de score de reputación con métricas por categoría (plazos, calidad, comunicación, presupuesto)
+
+Portal de Administrador (CEO):
+- Dashboard con KPIs: total proyectos, fondos en fideicomiso, familias/constructoras, alertas
+- Resumen financiero con gráficos de pagos mensuales
+- Vista de todas las obras con avance, presupuesto y estado de fideicomiso
+- Gestión de usuarios: familias registradas y constructoras con score
+- Sistema de alertas por tipo (warning, danger, info, success) con indicador de no leído
+- Generación de reportes PDF para cada módulo
+
+Login con selección de roles (Familia / Constructora / Administrador)
+
+Ahora, sobre la arquitectura completa que propongo:
+
+Hito 1 — Web Pública y Autenticación (Semanas 1-2)
+- Landing page de certia.com.ar optimizada para SEO
+- Sistema de autenticación seguro con JWT y roles diferenciados
+- Base de datos PostgreSQL con modelo relacional para proyectos, usuarios, etapas y pagos
+
+Hito 2 — Portal de Familias (Semanas 3-5)
+- Dashboard con saldo de fideicomiso en tiempo real
+- Seguimiento de etapas con timeline visual
+- Carga de fotos con API de geolocalización del navegador
+- Informes descargables en PDF
+
+Hito 3 — Portal de Constructoras (Semanas 6-7)
+- Vista de obras activas y etapas aprobadas
+- Registro y seguimiento de pagos recibidos
+- Sistema de puntuación (score) con métricas
+
+Hito 4 — Panel de Administrador y API REST (Semanas 8-10)
+- Dashboard CEO con visión 360° de todas las obras
+- Gestión de usuarios con roles
+- Sistema de alertas inteligentes
+- API REST completamente documentada (Swagger/OpenAPI) para futura app móvil
+- Generación de reportes
+
+Hito 5 — QA, Optimización y Despliegue (Semanas 11-12)
+- Testing integral (unitarios, integración, E2E)
+- Optimización de rendimiento
+- Despliegue en producción
+- Documentación técnica
+
+Stack técnico:
+- Frontend: Next.js con TypeScript + Tailwind CSS
+- Backend: Node.js con Express (API REST documentada con Swagger)
+- Base de datos: PostgreSQL
+- Autenticación: JWT con roles (familia, constructora, admin)
+- Geolocalización: Browser Geolocation API
+- Reportes: Generación PDF server-side
+- API: RESTful, preparada para integración con app móvil
+
+Por qué yo:
+- Ya construí la demo — entiendo la complejidad de múltiples portales con roles
+- Tengo experiencia directa con plataformas SaaS con autenticación y dashboards personalizados
+- La API REST está diseñada pensando en la futura app móvil desde el día uno
+- Implementé geolocalización real para fotos de inspección
+
+Estoy listo para comenzar de inmediato y entregar dentro del plazo acordado con pagos por hitos.
+
+Atentamente
